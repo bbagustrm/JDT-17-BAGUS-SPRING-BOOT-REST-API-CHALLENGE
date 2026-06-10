@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: jdt17.spring.restapi.challenge
+app:
+  name: ${APP_NAME:Unknown Application}
+  message: Default message
+  rates:
+    USD_IDR: 16000
+    IDR_USD: 0.0000625
+    SGD_IDR: 12500
+    IDR_SGD: 0.00008
+
+server:
+  port: 8080
